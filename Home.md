@@ -1,0 +1,2 @@
+03/07:
+We implemented a rudimentary graphing system to detect and visualize eye movements. We still have to deal with issues regarding noise and stochastic resonance within the system, however, large-scale patterns are easily visually detectable. Filtration techniques and processing must be implemented in the future to obtain clearer data. 
