@@ -1,5 +1,5 @@
 
-04/29/22:
+04/29/22: </br>
 Horizontal tracking implementation via edge points of the eye is now implemented <br/>
 Data normalization and moving average measures also implemented to reduce noise <br/>
 Graphs and Data outputs now reflect time series data <br/>
